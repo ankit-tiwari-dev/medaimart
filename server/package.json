@@ -1,7 +1,7 @@
 {
   "name": "server",
   "version": "1.0.0",
-  "description": "",
+  "description": "MedAImart API: listings, orders, payments, wallets and rider KYC",
   "main": "index.js",
   "type": "module",
   "scripts": {

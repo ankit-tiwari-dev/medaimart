@@ -22,6 +22,11 @@ Sellers photograph a medicine and the Groq vision model fills in the details. Bu
 **Live app:** https://medaimart.vercel.app (the old https://medicine-resale-platform.vercel.app address still works)<br>
 **API:** https://medicine-resale-platform.onrender.com/api/v1 (health check: [`/api/v1/health`](https://medicine-resale-platform.onrender.com/api/v1/health))
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/home-dark.png">
+  <img alt="MedAImart home page: the headline Unused medicines, verified before they're resold, beside a listing card showing each check from photo upload to sale." src=".github/assets/home-light.png" width="100%">
+</picture>
+
 ## How it works
 
 ```mermaid
@@ -210,6 +215,10 @@ docs/                project documentation (start at docs/README.md)
 | [docs/development.md](docs/development.md) | Run tests, use a local replica set, and fix common problems |
 | [docs/deployment.md](docs/deployment.md) | Deploy to Render and Vercel and set up the GitHub Actions jobs |
 | [client/docs/](client/docs/ARCHITECTURE.md) | Work on the React client |
+
+## Contributing
+
+Bug reports and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems privately, as [SECURITY.md](SECURITY.md) describes.
 
 ## License
 
